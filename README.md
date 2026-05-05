@@ -31,3 +31,8 @@ Technical Requirements
 •	React + TypeScript
 •	Mock data + mock streaming behavior
 •	Clean, modular component structure
+
+To run the project locally, please check out the project from git
+Run 'npm install' and then run 'npm run dev'
+
+[![Demo]](<video controls src="https://github.com/vijayakv-dev/agentic-developer-portal/blob/main/Portal_demo.mov" title="Portal_demo.mov"></video>)
