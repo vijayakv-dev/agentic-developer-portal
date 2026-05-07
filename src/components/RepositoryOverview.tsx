@@ -16,7 +16,9 @@ export function RepositoryOverview({ repo }: RepositoryOverviewProps) {
         <div className="section-heading">
           <div>
             <Typography variant="subtitle1" className="eyebrow">Step 2</Typography>
-            <h2 id="repo-overview-title">Repository overview</h2>
+            <Typography variant="h6" sx={{ fontWeight: "bold" }} id="repo-overview-title">
+              Repository overview
+            </Typography>
           </div>
         </div>
 
@@ -29,11 +31,15 @@ export function RepositoryOverview({ repo }: RepositoryOverviewProps) {
           className="repository-card"
         >
           <CardContent className="repository-card-content" sx={{ padding: 2 }}>
-            <h3>{repo.name}</h3>
+            <Typography variant="h6" sx={{ fontWeight: "bold" }}>
+              {repo.name}
+            </Typography>
 
-            <p>{repo.description}</p>
+            <Typography variant="body2" sx={{ marginBottom: 2 }}>
+              {repo.description}
+            </Typography>
 
-            <div
+            <Typography
               className="health-score"
               aria-label={`Repository health score ${repo.healthScore}`}
             >
@@ -41,11 +47,14 @@ export function RepositoryOverview({ repo }: RepositoryOverviewProps) {
                 <strong>Health: </strong>
                 <span>{repo.healthScore}</span>
               </p>
-            </div>
+            </Typography>
 
-            <p>
+            <Typography
+              className="owner"
+              aria-label={`Repository owner ${repo.owner}`}
+            >
               <strong>Owner:</strong> {repo.owner}
-            </p>
+            </Typography>
 
             <Box
               sx={{
@@ -54,20 +63,28 @@ export function RepositoryOverview({ repo }: RepositoryOverviewProps) {
                 gridTemplateColumns:
                   "repeat(auto-fill, minmax(min(150px, 100%), 1fr))",
                 gap: 2,
+                marginTop: 2,
               }}
             >
               {" "}
+              
               <article className="insight-card">
-                <strong>Branch: </strong>
-                <span>{repo.branch}</span>
+                <Typography variant="body2">
+                  <strong>Branch: </strong>
+                  <span>{repo.branch}</span>
+                </Typography>
               </article>
               <article className="insight-card">
-                <strong>Last commit: </strong>
-                <span>{repo.lastCommit}</span>
+                <Typography variant="body2">
+                  <strong>Last commit: </strong>
+                  <span>{repo.lastCommit}</span>
+                </Typography>
               </article>
               <article className="insight-card">
-                <strong>Open PRs: </strong>
-                <span>{repo.openPRs}</span>
+                <Typography variant="body2">
+                  <strong>Open PRs: </strong>
+                  <span>{repo.openPRs}</span>
+                </Typography>
               </article>
             </Box>
 
@@ -83,16 +100,22 @@ export function RepositoryOverview({ repo }: RepositoryOverviewProps) {
             >
               {" "}
               <article className="insight-card">
+                <Typography variant="body2">
                 <strong> Risk: </strong>
                 <span>{repo.riskLevel}</span>
+                </Typography>
               </article>
               <article className="insight-card">
+                <Typography variant="body2">
                 <strong>Test coverage: </strong>
                 <span>{repo.testCoverage}%</span>
+                </Typography>
               </article>
               <article className="insight-card">
-                <strong>Outdated deps: </strong>
-                <span> {repo.dependenciesOutdated}</span>
+                <Typography variant="body2">
+                  <strong>Outdated deps: </strong>
+                  <span> {repo.dependenciesOutdated}</span>
+                </Typography>
               </article>
             </Box>
           </CardContent>

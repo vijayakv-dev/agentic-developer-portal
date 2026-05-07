@@ -26,23 +26,28 @@ export function AgentExecutionPanel({
       <CardContent>
         <div className="section-heading">
           <div>
-            <Typography variant="subtitle1" className="eyebrow">Step 4</Typography>
-            <h2 id="execution-title">Agent execution</h2>
+            <Typography variant="subtitle1">
+              Step 4
+            </Typography>
+            <Typography
+              variant="h6"
+              sx={{ fontWeight: "bold" }}
+              id="execution-title"
+            >
+              Agent execution
+            </Typography>
           </div>
         </div>
 
-        <Box>
-          <div className="bg-black text-sm text-white p-4 rounded-xl font-mono">
-            <div>
-              <h2>
-                <strong>Repository:</strong> <span>{repo.name}</span>
-              </h2>
-              <p>
-                <strong>Task:</strong> <span>{task}</span>
-              </p>
-            </div>
+        <Box sx={{mt:2}}>
+            <Typography variant="subtitle1">
+              <strong>Repository:</strong> <span>{repo.name}</span>
+            </Typography>
+            <Typography variant="subtitle1">
+              <strong>Task:</strong> <span>{task}</span>
+            </Typography>
 
-            <Box sx={{ background: "grey", borderRadius: "8px", p: 1 }}>
+            <Box sx={{ background: "grey", borderRadius: "8px", p: 1, mt: 1 }}>
               {agentTaskLogs[0].steps.map((step) => (
                 <div key={step.id}>
                   <div>
@@ -57,7 +62,6 @@ export function AgentExecutionPanel({
                 </div>
               ))}
             </Box>
-          </div>
         </Box>
       </CardContent>
     </Card>

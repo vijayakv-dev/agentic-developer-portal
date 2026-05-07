@@ -17,10 +17,10 @@ export function AgentTaskPicker({
     <Card className="panel task-panel" aria-labelledby="agent-task-title" sx={{marginTop:2}}  variant="outlined">
       <CardContent>
       <div className="section-heading">
-        <div>
           <Typography variant="subtitle1" className="eyebrow">Step 3</Typography>
-          <h2 id="agent-task-title">Run agent task</h2>
-        </div>
+          <Typography variant="h6" sx={{ fontWeight: "bold" }} id="agent-task-title">
+            Run agent task
+          </Typography>
       </div>
       <Box
         className="task-grid"
@@ -57,8 +57,12 @@ export function AgentTaskPicker({
                 aria-pressed={selected}
               >
                 <Typography variant="subtitle1" sx={{ fontWeight: "bold", textTransform: "uppercase" }}>{task.category}</Typography>
-                <Typography variant="body2">{task.name}</Typography>
-                <Typography variant="caption">{task.description}</Typography>
+                <Typography variant="body2" sx={{ marginBottom: 1 }}>
+                  {task.name}
+                </Typography>
+                <Typography variant="caption">
+                  {task.description}
+                </Typography>
               </CardActionArea>
               </CardContent>
             </Card>

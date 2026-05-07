@@ -62,12 +62,13 @@ function App() {
         </header>
       </Box>
       <Box
-        className="task-grid"
+        className="layout-grid"
         sx={{
           display: "grid",
           gridAutoRows: "1fr",
           gridTemplateColumns: "1fr 1fr 1fr",
           gap: 2,
+          marginTop: 2,
         }}
       >
         <RepositoryList

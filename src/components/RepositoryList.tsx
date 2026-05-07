@@ -1,4 +1,3 @@
-
 import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
 import List from "@mui/material/List";
@@ -31,11 +30,18 @@ export function RepositoryList({
       aria-labelledby="repository-list-title"
       variant="outlined"
     >
-       
       <CardContent>
         <div className="repository-list-header">
-           <Typography variant="subtitle1" className="eyebrow">Step 1</Typography>
-          <h2 id="repository-list-title">Choose a Repository</h2>
+          <Typography variant="subtitle1" className="eyebrow">
+            Step 1
+          </Typography>
+          <Typography
+            variant="h6"
+            sx={{ fontWeight: "bold" }}
+            id="repository-list-title"
+          >
+            Choose a Repository
+          </Typography>
         </div>
 
         <div className="search">
@@ -79,17 +85,18 @@ export function RepositoryList({
                   aria-label={`Select repository ${repo.name}`}
                 >
                   <div className="repository-card-content">
-                    <h3>{repo.name}</h3>
-                    <p>{repo.id}</p>
-                    <p>
-                      <strong>Language:</strong> {repo.language}
-                    </p>
-                    <p>
+                    <Typography variant="h6" sx={{ fontWeight: "bold" }}>
+                      {repo.name}
+                    </Typography>
+                    <Typography variant="body2" sx={{ marginBottom: 1 }}>
+                      <strong>ID:</strong> {repo.id}
+                    </Typography>
+                    <Typography variant="body2" sx={{ marginBottom: 1 }}>
                       <strong>Owner:</strong> {repo.owner}
-                    </p>
-                    <p>
+                    </Typography>
+                    <Typography variant="body2" sx={{ marginBottom: 1 }}>
                       <strong>Risk:</strong> {repo.riskLevel}
-                    </p>
+                    </Typography>
                   </div>
                 </CardActionArea>
               </Card>
