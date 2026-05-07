@@ -36,4 +36,4 @@ To run the project locally, please check out the project from git
 Run 'npm install' and then run 'npm run dev'
 
 <!-- Portal Demo Video-->
-![Demo](https://github.com/vijayakv-dev/agentic-developer-portal/blob/main/portal-demo.mp4")
+[![Demo]](https://github.com/vijayakv-dev/agentic-developer-portal/blob/main/portal-demo.mp4)
